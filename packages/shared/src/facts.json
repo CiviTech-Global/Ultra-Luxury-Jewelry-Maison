@@ -1,0 +1,721 @@
+{
+ "accent-ring": {
+  "stones": 3,
+  "carats": 3.46,
+  "groups": [
+   {
+    "cut": "emerald",
+    "role": "centre",
+    "gem": "diamond",
+    "count": 1,
+    "carats": 3,
+    "width": 6.9
+   },
+   {
+    "cut": "taper",
+    "role": "side",
+    "gem": "diamond",
+    "count": 2,
+    "carats": 0.46,
+    "width": 2.8
+   }
+  ],
+  "size": [
+   21.2,
+   27.8,
+   9.7
+  ],
+  "triangles": 20256
+ },
+ "accent-pendant": {
+  "stones": 3,
+  "carats": 0.51,
+  "groups": [
+   {
+    "cut": "taper",
+    "role": "side",
+    "gem": "diamond",
+    "count": 3,
+    "carats": 0.51,
+    "width": 2.5
+   }
+  ],
+  "size": [
+   118.2,
+   192.8,
+   5.8
+  ],
+  "triangles": 100848
+ },
+ "accent-earrings": {
+  "stones": 4,
+  "carats": 2.03,
+  "groups": [
+   {
+    "cut": "taper",
+    "role": "side",
+    "gem": "diamond",
+    "count": 4,
+    "carats": 2.03,
+    "width": 4.1
+   }
+  ],
+  "size": [
+   9.3,
+   20.9,
+   17
+  ],
+  "triangles": 10876
+ },
+ "accent-cuff": {
+  "stones": 5,
+  "carats": 0.57,
+  "groups": [
+   {
+    "cut": "taper",
+    "role": "side",
+    "gem": "diamond",
+    "count": 5,
+    "carats": 0.57,
+    "width": 2.5
+   }
+  ],
+  "size": [
+   61.9,
+   52.5,
+   6.7
+  ],
+  "triangles": 35736
+ },
+ "elan-solitaire": {
+  "stones": 1,
+  "carats": 2,
+  "groups": [
+   {
+    "cut": "round",
+    "role": "centre",
+    "gem": "diamond",
+    "count": 1,
+    "carats": 2,
+    "width": 8.1
+   }
+  ],
+  "size": [
+   19.8,
+   26.9,
+   9.5
+  ],
+  "triangles": 18288
+ },
+ "aube-ring": {
+  "stones": 19,
+  "carats": 2.23,
+  "groups": [
+   {
+    "cut": "oval",
+    "role": "centre",
+    "gem": "diamond",
+    "count": 1,
+    "carats": 2,
+    "width": 7.2
+   },
+   {
+    "cut": "round",
+    "role": "melee",
+    "gem": "diamond",
+    "count": 18,
+    "carats": 0.23,
+    "width": 1.5
+   }
+  ],
+  "size": [
+   20.8,
+   27.6,
+   10
+  ],
+  "triangles": 23392
+ },
+ "trinite-ring": {
+  "stones": 3,
+  "carats": 2.79,
+  "groups": [
+   {
+    "cut": "cushion",
+    "role": "centre",
+    "gem": "diamond",
+    "count": 1,
+    "carats": 2,
+    "width": 7.6
+   },
+   {
+    "cut": "pear",
+    "role": "side",
+    "gem": "diamond",
+    "count": 2,
+    "carats": 0.79,
+    "width": 4.3
+   }
+  ],
+  "size": [
+   22.8,
+   26.8,
+   8.1
+  ],
+  "triangles": 20524
+ },
+ "serment-band": {
+  "stones": 0,
+  "carats": 0,
+  "groups": [],
+  "size": [
+   20,
+   20,
+   3
+  ],
+  "triangles": 10080
+ },
+ "ronde-band": {
+  "stones": 26,
+  "carats": 1.3,
+  "groups": [
+   {
+    "cut": "round",
+    "role": "melee",
+    "gem": "diamond",
+    "count": 26,
+    "carats": 1.3,
+    "width": 2.4
+   }
+  ],
+  "size": [
+   22.8,
+   22.6,
+   2.9
+  ],
+  "triangles": 12608
+ },
+ "cadence-band": {
+  "stones": 21,
+  "carats": 4.54,
+  "groups": [
+   {
+    "cut": "emerald",
+    "role": "melee",
+    "gem": "diamond",
+    "count": 21,
+    "carats": 4.54,
+    "width": 2.9
+   }
+  ],
+  "size": [
+   24.6,
+   24.6,
+   4
+  ],
+  "triangles": 13320
+ },
+ "lumiere-line": {
+  "stones": 52,
+  "carats": 7.06,
+  "groups": [
+   {
+    "cut": "round",
+    "role": "melee",
+    "gem": "diamond",
+    "count": 52,
+    "carats": 7.06,
+    "width": 3.3
+   }
+  ],
+  "size": [
+   64.3,
+   55.3,
+   3.3
+  ],
+  "triangles": 91936
+ },
+ "aurore-bangle": {
+  "stones": 243,
+  "carats": 8.03,
+  "groups": [
+   {
+    "cut": "round",
+    "role": "melee",
+    "gem": "diamond",
+    "count": 243,
+    "carats": 8.03,
+    "width": 2.1
+   }
+  ],
+  "size": [
+   63.2,
+   54.2,
+   7.8
+  ],
+  "triangles": 61920
+ },
+ "point-studs": {
+  "stones": 2,
+  "carats": 2,
+  "groups": [
+   {
+    "cut": "round",
+    "role": "centre",
+    "gem": "diamond",
+    "count": 2,
+    "carats": 2,
+    "width": 6.4
+   }
+  ],
+  "size": [
+   6.5,
+   6.5,
+   16.7
+  ],
+  "triangles": 6780
+ },
+ "orbe-hoops": {
+  "stones": 48,
+  "carats": 0.89,
+  "groups": [
+   {
+    "cut": "round",
+    "role": "melee",
+    "gem": "diamond",
+    "count": 48,
+    "carats": 0.89,
+    "width": 1.7
+   }
+  ],
+  "size": [
+   2.1,
+   22.5,
+   22.6
+  ],
+  "triangles": 10108
+ },
+ "goutte-pendant": {
+  "stones": 31,
+  "carats": 3.25,
+  "groups": [
+   {
+    "cut": "pear",
+    "role": "centre",
+    "gem": "diamond",
+    "count": 1,
+    "carats": 3,
+    "width": 8.4
+   },
+   {
+    "cut": "round",
+    "role": "melee",
+    "gem": "diamond",
+    "count": 30,
+    "carats": 0.25,
+    "width": 2.2
+   }
+  ],
+  "size": [
+   118.2,
+   186.5,
+   12.4
+  ],
+  "triangles": 104592
+ },
+ "verger-ring": {
+  "stones": 3,
+  "carats": 4.15,
+  "groups": [
+   {
+    "cut": "emerald",
+    "role": "centre",
+    "gem": "emerald",
+    "count": 1,
+    "carats": 3.5,
+    "width": 7.9
+   },
+   {
+    "cut": "taper",
+    "role": "side",
+    "gem": "diamond",
+    "count": 2,
+    "carats": 0.65,
+    "width": 3.1
+   }
+  ],
+  "size": [
+   23.8,
+   29,
+   11.1
+  ],
+  "triangles": 20256
+ },
+ "verger-earrings": {
+  "stones": 62,
+  "carats": 5.78,
+  "groups": [
+   {
+    "cut": "emerald",
+    "role": "centre",
+    "gem": "emerald",
+    "count": 2,
+    "carats": 5,
+    "width": 7.1
+   },
+   {
+    "cut": "marquise",
+    "role": "melee",
+    "gem": "diamond",
+    "count": 2,
+    "carats": 0.23,
+    "width": 2.6
+   },
+   {
+    "cut": "round",
+    "role": "melee",
+    "gem": "diamond",
+    "count": 58,
+    "carats": 0.55,
+    "width": 2.6
+   }
+  ],
+  "size": [
+   10.4,
+   21.6,
+   17.3
+  ],
+  "triangles": 21320
+ },
+ "couronne-ring": {
+  "stones": 43,
+  "carats": 2.94,
+  "groups": [
+   {
+    "cut": "cushion",
+    "role": "centre",
+    "gem": "sapphire",
+    "count": 1,
+    "carats": 2.5,
+    "width": 7.9
+   },
+   {
+    "cut": "round",
+    "role": "melee",
+    "gem": "diamond",
+    "count": 42,
+    "carats": 0.44,
+    "width": 1.5
+   }
+  ],
+  "size": [
+   20.8,
+   27.1,
+   11.8
+  ],
+  "triangles": 33280
+ },
+ "grenade-pendant": {
+  "stones": 26,
+  "carats": 3.23,
+  "groups": [
+   {
+    "cut": "cushion",
+    "role": "centre",
+    "gem": "ruby",
+    "count": 1,
+    "carats": 3,
+    "width": 8.3
+   },
+   {
+    "cut": "round",
+    "role": "melee",
+    "gem": "diamond",
+    "count": 25,
+    "carats": 0.23,
+    "width": 1.3
+   }
+  ],
+  "size": [
+   118.2,
+   182.7,
+   8.8
+  ],
+  "triangles": 101488
+ },
+ "trois-jardins-ring": {
+  "stones": 33,
+  "carats": 4.03,
+  "groups": [
+   {
+    "cut": "oval",
+    "role": "side",
+    "gem": "ruby",
+    "count": 1,
+    "carats": 0.84,
+    "width": 5.2
+   },
+   {
+    "cut": "oval",
+    "role": "side",
+    "gem": "sapphire",
+    "count": 1,
+    "carats": 0.84,
+    "width": 5.2
+   },
+   {
+    "cut": "oval",
+    "role": "centre",
+    "gem": "emerald",
+    "count": 1,
+    "carats": 0.57,
+    "width": 5.2
+   },
+   {
+    "cut": "round",
+    "role": "melee",
+    "gem": "diamond",
+    "count": 30,
+    "carats": 1.77,
+    "width": 2.5
+   }
+  ],
+  "size": [
+   20.3,
+   28.8,
+   19.9
+  ],
+  "triangles": 76232
+ },
+ "cascade-collar": {
+  "stones": 297,
+  "carats": 65.04,
+  "groups": [
+   {
+    "cut": "pear",
+    "role": "centre",
+    "gem": "diamond",
+    "count": 1,
+    "carats": 11.24,
+    "width": 13
+   },
+   {
+    "cut": "pear",
+    "role": "side",
+    "gem": "diamond",
+    "count": 26,
+    "carats": 29.57,
+    "width": 8
+   },
+   {
+    "cut": "marquise",
+    "role": "melee",
+    "gem": "diamond",
+    "count": 54,
+    "carats": 10.22,
+    "width": 3.7
+   },
+   {
+    "cut": "round",
+    "role": "melee",
+    "gem": "diamond",
+    "count": 216,
+    "carats": 14.01,
+    "width": 4.4
+   }
+  ],
+  "size": [
+   160.3,
+   178.3,
+   19.2
+  ],
+  "triangles": 381744
+ },
+ "lumiere-riviere": {
+  "stones": 81,
+  "carats": 38.62,
+  "groups": [
+   {
+    "cut": "round",
+    "role": "melee",
+    "gem": "diamond",
+    "count": 81,
+    "carats": 38.62,
+    "width": 7.2
+   }
+  ],
+  "size": [
+   131.3,
+   154.3,
+   7.2
+  ],
+  "triangles": 288752
+ },
+ "larme-earrings": {
+  "stones": 44,
+  "carats": 9.25,
+  "groups": [
+   {
+    "cut": "pear",
+    "role": "centre",
+    "gem": "diamond",
+    "count": 2,
+    "carats": 7.97,
+    "width": 9.2
+   },
+   {
+    "cut": "pear",
+    "role": "side",
+    "gem": "diamond",
+    "count": 2,
+    "carats": 1,
+    "width": 4.6
+   },
+   {
+    "cut": "round",
+    "role": "melee",
+    "gem": "diamond",
+    "count": 40,
+    "carats": 0.28,
+    "width": 2
+   }
+  ],
+  "size": [
+   13.6,
+   28.7,
+   19.7
+  ],
+  "triangles": 20658
+ },
+ "floraison-earrings": {
+  "stones": 84,
+  "carats": 18.17,
+  "groups": [
+   {
+    "cut": "pear",
+    "role": "centre",
+    "gem": "diamond",
+    "count": 2,
+    "carats": 2.68,
+    "width": 6.4
+   },
+   {
+    "cut": "pear",
+    "role": "melee",
+    "gem": "diamond",
+    "count": 50,
+    "carats": 12.05,
+    "width": 4.2
+   },
+   {
+    "cut": "round",
+    "role": "melee",
+    "gem": "diamond",
+    "count": 10,
+    "carats": 1.53,
+    "width": 4
+   },
+   {
+    "cut": "marquise",
+    "role": "melee",
+    "gem": "diamond",
+    "count": 22,
+    "carats": 1.91,
+    "width": 2.6
+   }
+  ],
+  "size": [
+   30.3,
+   63.7,
+   17.2
+  ],
+  "triangles": 77590
+ },
+ "nuit-ring": {
+  "stones": 15,
+  "carats": 6.6,
+  "groups": [
+   {
+    "cut": "oval",
+    "role": "centre",
+    "gem": "sapphire",
+    "count": 1,
+    "carats": 5,
+    "width": 9.4
+   },
+   {
+    "cut": "marquise",
+    "role": "melee",
+    "gem": "diamond",
+    "count": 14,
+    "carats": 1.6,
+    "width": 2.6
+   }
+  ],
+  "size": [
+   20.3,
+   30.3,
+   24.4
+  ],
+  "triangles": 42664
+ },
+ "sceau-signet": {
+  "stones": 1,
+  "carats": 4.3,
+  "groups": [
+   {
+    "cut": "tablet",
+    "role": "centre",
+    "gem": "onyx",
+    "count": 1,
+    "carats": 4.3,
+    "width": 10.6
+   }
+  ],
+  "size": [
+   23.3,
+   31.5,
+   15
+  ],
+  "triangles": 15200
+ },
+ "meridien-band": {
+  "stones": 16,
+  "carats": 2.01,
+  "groups": [
+   {
+    "cut": "baguette",
+    "role": "side",
+    "gem": "diamond",
+    "count": 16,
+    "carats": 2.01,
+    "width": 2.1
+   }
+  ],
+  "size": [
+   28,
+   28,
+   6.4
+  ],
+  "triangles": 17440
+ },
+ "carre-cufflinks": {
+  "stones": 2,
+  "carats": 11.39,
+  "groups": [
+   {
+    "cut": "asscher",
+    "role": "centre",
+    "gem": "sapphire",
+    "count": 2,
+    "carats": 11.39,
+    "width": 9.4
+   }
+  ],
+  "size": [
+   18.4,
+   11.7,
+   26.4
+  ],
+  "triangles": 5888
+ }
+}

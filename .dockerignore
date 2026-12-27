@@ -1,0 +1,11 @@
+**/node_modules
+**/.next
+**/dist-*
+**/out
+.git
+.env*
+.data
+e2e
+studio
+test-results
+playwright-report
