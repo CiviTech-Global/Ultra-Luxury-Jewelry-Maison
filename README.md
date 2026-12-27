@@ -12,10 +12,10 @@ cp .env.example .env        # set POSTGRES_PASSWORD
 docker compose up --build   # http://localhost:8787
 ```
 
-New items start with no stock. Set `SEED_STOCK=1` for a first look, or enter real counts at `/admin`. To make someone staff:
+New items start with no stock. Set `SEED_STOCK=1` for a first look, or enter real counts at `/admin`. To make someone staff, let them create an account, then:
 
 ```bash
-docker compose exec db psql -U eleve -c "update users set role='admin' where email='you@example.com'"
+docker compose exec site node apps/api/src/make-admin.ts you@example.com
 ```
 
 For development (Node 24 or later): `npm install`, then `npm run dev:api` and `npm run dev` in two terminals. The API keeps its own embedded database in `.data/`, so nothing else is needed.
