@@ -24,6 +24,7 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - name: API tests again, on real Postgres
+        if: ${{ !cancelled() }}
         run: npx vitest run --root apps/api
         env: { TEST_DATABASE_URL: "postgres://postgres:test@localhost:5432/postgres" }
 
