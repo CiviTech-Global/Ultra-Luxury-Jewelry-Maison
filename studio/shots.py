@@ -109,12 +109,12 @@ def spill():
     noir(.7, seed=5); camera((0, -150, 128), (1, -1, 2), lens=100, fstop=26, focus=(0, -4, 3)); return {}
 SHOTS['e-stones'] = (2000, 1250, 5, spill)
 def bench():
-    """The solitaire before assembly: stone, claw basket and band laid out in the order they come together."""
-    clear(); slab((.012, .011, .010), .34); place('elan-solitaire', 'yellow', rot=(36, -20, 0), order='YXZ', pos=(24, 6, 0)); o = place('loose-round', rot=(22, 10, 0), ground=True, pos=(-25, -4, 0)); place('serment-band', 'yellow', rot=(-90, 0, 0), pos=(-2, 8, 0)); place('loose-taper', rot=(20, 60, 0), pos=(-37, 15, 0)); noir(.8, warm=True); camera((-4, -150, 80), (-4, 2, 8), lens=74, fstop=30, focus=(-20, -4, 6)); return {}
+    """A loose stone, a plain band and the solitaire, side by side."""
+    clear(); slab((.012, .011, .010), .34); place('elan-solitaire', 'yellow', rot=(36, -20, 0), order='YXZ', pos=(24, 6, 0)); o = place('loose-round', rot=(22, 10, 0), ground=False)[0]; o.matrix_world = Matrix.Scale(8.1 / max(np.ptp(points([o]), axis=0)), 4) @ o.matrix_world; o.matrix_world = Matrix.Translation((-26, -2, -points([o])[:, 2].min())) @ o.matrix_world; place('serment-band', 'yellow', rot=(-90, 0, 0), pos=(-2, 8, 0)); noir(.8, warm=True); camera((-2, -150, 80), (0, 2, 9), lens=80, fstop=30, focus=(-14, 0, 6)); return {}
 SHOTS['e-bench'] = (2000, 1250, 5, bench)
 def trio():
     clear(); stone_block((74, 60, 26), (0, 6, 0), (.66, .58, .48), rot=6); stone_block((34, 34, 52), (-30, 44, 0), (.66, .58, .48), rot=-9); sweep_ground((.46, .39, .31), back=260)
-    place('serment-band', 'yellow', rot=(0, 62, 0), pos=(-15, -6, 26)); place('serment-band', 'platinum', rot=(-90, 0, 0), pos=(6, -10, 26)); place('serment-band', 'rose', rot=(-78, 0, 12), pos=(17, -2, 26.4), sink=.4); place('elan-solitaire', 'yellow', rot=(24, -30, 0), order='YXZ', pos=(-30, 40, 52)); soleil(-52, 30); camera((26, -170, 74), (-6, 6, 38), lens=88, fstop=34, focus=(0, -6, 30)); return dict(warm=.02)
+    place('serment-band', 'yellow', rot=(0, 62, 0), pos=(-15, -6, 26)); place('serment-band', 'platinum', rot=(-90, 0, 0), pos=(4, -14, 26)); place('serment-band', 'rose', rot=(-90, 0, 0), pos=(22, 8, 26)); place('elan-solitaire', 'yellow', rot=(24, -30, 0), order='YXZ', pos=(-30, 40, 52)); soleil(-52, 30); camera((26, -170, 74), (-4, 6, 46), lens=68, fstop=34, focus=(0, -6, 34)); return dict(warm=.02)
 SHOTS['e-metals'] = (1500, 1875, 3, trio)
 def vow():
     clear(); silk((.62, .57, .50), size=86, height=10, seed=9, calm=24, rough=.42, sheen=.3); place('elan-solitaire', 'platinum', rot=(64, 0, 16), pos=(-7, 0, 0)); place('serment-band', 'platinum', rot=(-84, 0, 10), pos=(15, -6, 0), sink=.3); world((.12, .12, .125)); softbox((-120, 60, 120), (60, 80), 8); softbox((120, 40, 70), (20, 120), 7); softbox((0, -120, 120), (120, 16), 5); softbox((0, 20, 220), (40, 40), 7); camera((8, -110, 118), (3, -4, 5), lens=100, fstop=36, focus=(-7, -10, 9)); return dict(exposure=-.05)
@@ -131,7 +131,7 @@ SHOTS['e-gift'] = (1500, 1875, 3, gift)
 def wall_of(name, m, seed, w, h, az, el, r, fill, side, up, calm=70, k=.62, color=INK):
     def go(): clear(); silk(color, size=150, height=20, seed=seed, calm=calm, sheen=.0, rough=.27); o = flat(name, m, GEMS.get(name), sink=.4); noir(k, seed=6); fit(front(o, r), az, el, lens=95, fill=fill, side=side, up=up, fstop=30); return dict(black=.010, exposure=.22)
     return (w, h, 5, go)
-SHOTS['e-cascade'] = wall_of('cascade-collar', 'platinum', 21, 2400, 1350, -22, 44, 104, .86, .16, 0); SHOTS['e-riviere'] = wall_of('lumiere-riviere', 'platinum', 14, 2000, 1250, 30, 34, 90, 1.02, -.1, .05)
+SHOTS['e-cascade'] = wall_of('cascade-collar', 'platinum', 21, 2400, 1350, -22, 44, 104, .78, .38, .20); SHOTS['e-riviere'] = wall_of('lumiere-riviere', 'platinum', 14, 2000, 1250, 30, 34, 90, 1.02, -.1, .05)
 
 # The light that moves: one frame of the same ring for each position of a lamp carried round it.
 N = 14
