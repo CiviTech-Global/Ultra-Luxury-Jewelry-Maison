@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default () => <div className="night" style={{ minHeight: '80vh', display: 'grid', alignContent: 'center' }}><div className="wrap pagehead"><h1 className="t0">Not in this drawer</h1><p className="lead quiet">The page you asked for has moved, or was never here.</p><div className="acts"><Link className="btn" href="/jewelry/">See the jewelry</Link><Link className="btn line" href="/">Go to the front page</Link></div></div></div>;

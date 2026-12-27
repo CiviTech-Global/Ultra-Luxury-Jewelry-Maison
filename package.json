@@ -1,0 +1,32 @@
+{
+  "name": "eleve",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "sharp": "^0.34.0",
+    "typescript": "^7.1.2",
+    "vitest": "^4.1.12"
+  },
+  "scripts": {
+    "dev": "npm run dev -w @eleve/web",
+    "dev:api": "npm run dev -w @eleve/api",
+    "facts": "node scripts/facts.mjs",
+    "pictures": "node studio/media.mjs",
+    "typecheck": "tsc -p packages/atelier && tsc -p packages/shared && tsc -p apps/api && tsc -p apps/web",
+    "test": "vitest run --root packages/atelier && vitest run --root packages/shared && vitest run --root apps/api && vitest run --root apps/web",
+    "build:full": "node scripts/build.mjs full",
+    "build:pages": "node scripts/build.mjs pages",
+    "build:e2e": "node scripts/build.mjs full pages",
+    "e2e": "playwright test"
+  }
+}

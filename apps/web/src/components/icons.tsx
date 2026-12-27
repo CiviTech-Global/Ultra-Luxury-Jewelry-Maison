@@ -1,0 +1,4 @@
+const PATHS = { search: 'M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13ZM15.3 15.3 20 20', heart: 'M12 19.5S4.5 15 4.5 9.6A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7.5 1.6C19.5 15 12 19.5 12 19.5Z', user: 'M12 11.5a3.6 3.6 0 1 0 0-7.2 3.6 3.6 0 0 0 0 7.2ZM5 20c.6-3.6 3.4-5.4 7-5.4s6.4 1.8 7 5.4', bag: 'M5.5 8.5h13l.9 11.5H4.600ZM9 8.500V7a3 3 0 0 1 6 0v1.500', close: 'm6 6 12 12M18 6 6 18', plus: 'M12 6v12M6 12h12', minus: 'M6 12h12', compare: 'M8 5v14M16 5v14M5 9h6M13 15h6', home: 'M5 12a7 7 0 1 1 2.200 5.100M5 17v-4h4' } as const;
+export const Icon = ({ name }: { name: keyof typeof PATHS }) => <svg viewBox="0 0 24 24" aria-hidden="true"><path d={PATHS[name]} /></svg>;
+/** The name, with its three accents cut as tapered baguettes. */
+export const Wordmark = ({ className = 'mark' }: { className?: string }) => <span className={className} aria-hidden="true">{[...'ELEVE'].map((c, i) => <span key={i} className={c === 'E' ? 'e' : undefined}>{c}</span>)}</span>;
